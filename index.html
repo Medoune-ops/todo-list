@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1>Todo List</h1>
+
+    <!-- Formulaire d'ajout -->
+    <div class="input-area">
+      <input type="text" id="taskInput" placeholder="Nouvelle tâche..." autocomplete="off" />
+      <button class="btn btn--primary" id="addBtn">Ajouter</button>
+    </div>
+
+    <!-- Filtres -->
+    <div class="filters" role="group" aria-label="Filtrer les tâches">
+      <button class="btn btn--filter active" data-filter="tous">Tous</button>
+      <button class="btn btn--filter" data-filter="actifs">Actifs</button>
+      <button class="btn btn--filter" data-filter="termines">Terminés</button>
+    </div>
+
+    <!-- Liste des tâches -->
+    <ul id="taskList" aria-live="polite"></ul>
+
+    <p class="empty-msg" id="emptyMsg">Aucune tâche pour l'instant.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
